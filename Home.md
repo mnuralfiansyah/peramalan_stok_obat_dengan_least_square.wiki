@@ -1,0 +1,1 @@
+Welcome to the peramalan_stok_obat_dengan_least_square wiki!
